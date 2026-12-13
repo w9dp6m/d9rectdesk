@@ -1802,7 +1802,7 @@
      "name": "HERETIC E4B Q8_0",
      "size": "8 GB",
      "tier": "pair",
-     "note": "his first seat engine, restored to his roster by Solomon's word"
+     "note": "his first seat engine, restored to his roster by operator's word"
     },
     {
      "name": "Qwen3-4B-Thinking-2507",
@@ -1814,7 +1814,7 @@
      "name": "Qwen3-1.7B",
      "size": null,
      "tier": "together",
-     "note": "the ladder's floor rung — his fallback; the same model on the computer and on Solomon's phone (the Pixel 8 Pro, Wolf), sized to run on the phone"
+     "note": "the ladder's floor rung — his fallback; the same model on the computer and on operator's phone (the Pixel 8 Pro, Wolf), sized to run on the phone"
     }
    ],
    "note": "He can also respond through Muse Wonder in the cloud — 2T in Memory — one of the models he answers with, never his standing model, and never loaded on the machine."
