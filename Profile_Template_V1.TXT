@@ -2,7 +2,7 @@
   <img src="logo.jpg" width="150" alt="DirectDesk logo">
 </p>
 
-# Glen Modlin 
+# operator operator 
 
 ![DirectDesk at a glance](board.svg)
 
