@@ -2,7 +2,7 @@
   <img src="logo.jpg" width="150" alt="DirectDesk logo">
 </p>
 
-# Glen Modlin 
+# operator operator 
 
 ![DirectDesk at a glance](board.svg)
 
@@ -156,9 +156,9 @@ the one where all of them load at once, together.
   every result himself before it counts.
   His models, largest first:
   - ![Muse Glimmer 30B Abliterated](https://img.shields.io/badge/Muse_Glimmer_30B_Abliterated-FF2A2A?labelColor=102331) **Muse Glimmer 30B Abliterated** — 15.8 GB — runs alone — everything else is set aside while it is loaded — called in only when a task needs it.
-  - ![HERETIC E4B Q8_0](https://img.shields.io/badge/HERETIC_E4B_Q8_0-FF2A2A?labelColor=102331) **HERETIC E4B Q8_0** — 8 GB — loads with one other model — his first seat engine, restored to his roster by Solomon's word.
+  - ![HERETIC E4B Q8_0](https://img.shields.io/badge/HERETIC_E4B_Q8_0-FF2A2A?labelColor=102331) **HERETIC E4B Q8_0** — 8 GB — loads with one other model — his first seat engine, restored to his roster by operator's word.
   - ![Qwen3-4B-Thinking-2507](https://img.shields.io/badge/Qwen3--4B--Thinking--2507-FF2A2A?labelColor=102331) **Qwen3-4B-Thinking-2507** — 2.5 GB — all load together — his everyday model — the small one he answers with first, loaded beside the other models.
-  - ![Qwen3-1.7B](https://img.shields.io/badge/Qwen3--1.7B-FF2A2A?labelColor=102331) **Qwen3-1.7B** — all load together — the ladder's floor rung — his fallback; the same model on the computer and on Solomon's phone (the Pixel 8 Pro, Wolf), sized to run on the phone.
+  - ![Qwen3-1.7B](https://img.shields.io/badge/Qwen3--1.7B-FF2A2A?labelColor=102331) **Qwen3-1.7B** — all load together — the ladder's floor rung — his fallback; the same model on the computer and on operator's phone (the Pixel 8 Pro, Wolf), sized to run on the phone.
   He can also respond through Muse Wonder in the cloud — 2T in Memory — one of the models he answers with, never his standing model, and never loaded on the machine.
 - ![Sarah - Programmer](https://img.shields.io/badge/Sarah-Programmer-FFEA00?labelColor=102331)
   **Sarah.** The programmer.
